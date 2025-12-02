@@ -1,0 +1,14 @@
+C:\Users\neour\Pictures\ProjetoBanco\obj\Debug\net10.0\ProjetoBanco.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\neour\Pictures\ProjetoBanco\obj\Debug\net10.0\ProjetoBanco.AssemblyInfoInputs.cache
+C:\Users\neour\Pictures\ProjetoBanco\obj\Debug\net10.0\ProjetoBanco.AssemblyInfo.cs
+C:\Users\neour\Pictures\ProjetoBanco\obj\Debug\net10.0\ProjetoBanco.csproj.CoreCompileInputs.cache
+C:\Users\neour\Pictures\ProjetoBanco\bin\Debug\net10.0\ProjetoBanco.exe
+C:\Users\neour\Pictures\ProjetoBanco\bin\Debug\net10.0\ProjetoBanco.deps.json
+C:\Users\neour\Pictures\ProjetoBanco\bin\Debug\net10.0\ProjetoBanco.runtimeconfig.json
+C:\Users\neour\Pictures\ProjetoBanco\bin\Debug\net10.0\ProjetoBanco.dll
+C:\Users\neour\Pictures\ProjetoBanco\bin\Debug\net10.0\ProjetoBanco.pdb
+C:\Users\neour\Pictures\ProjetoBanco\obj\Debug\net10.0\ProjetoBanco.dll
+C:\Users\neour\Pictures\ProjetoBanco\obj\Debug\net10.0\refint\ProjetoBanco.dll
+C:\Users\neour\Pictures\ProjetoBanco\obj\Debug\net10.0\ProjetoBanco.pdb
+C:\Users\neour\Pictures\ProjetoBanco\obj\Debug\net10.0\ProjetoBanco.genruntimeconfig.cache
+C:\Users\neour\Pictures\ProjetoBanco\obj\Debug\net10.0\ref\ProjetoBanco.dll
